@@ -64,5 +64,9 @@ AURA is a static, client-side application built for beginners to explore DevOps 
 - Integrate a backend (e.g., Firebase) for persistent storage.
 - Implement a monitoring dashboard.
 
+## Monitoring
+- Current: Console logs for entry additions and history display.
+- Future: Add a dashboard with a tool like Sentry.
+
 ---
 *Last Updated: March 31, 2025*
