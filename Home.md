@@ -12,6 +12,7 @@ AURA is a static, client-side application built for beginners to explore DevOps 
 - Add skincare product entries with timestamps.
 - View history of logged entries.
 - Responsive, clean UI with no backend dependency.
+- Visualize skin mood trends with an interactive bar graph.
 
 ## How to Use
 1. **Visit the App**: Open [https://aura-tracker-one.vercel.app/](https://aura-tracker-one.vercel.app/).
