@@ -12,6 +12,7 @@ AURA is a static, client-side application built for beginners to explore DevOps 
 - Add skincare product entries with timestamps.
 - View history of logged entries.
 - Responsive, clean UI with no backend dependency.
+- Freemium: Free core tracking, premium ($2.99/month) for mood graphs, deletes, tips.
 - Visualize skin mood trends with an interactive bar graph.
 
 ## How to Use
